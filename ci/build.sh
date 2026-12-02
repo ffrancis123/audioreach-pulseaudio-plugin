@@ -15,7 +15,7 @@ if [ -z "${BUILD_ARGS}" ]; then
 fi
 
 # Build/Compile audioreach-pulseaudio-plugin
-source ${GITHUB_WORKSPACE}/install/environment-setup-armv8-2a-poky-linux
+source ${GITHUB_WORKSPACE}/install/environment-setup-armv8-2a-qcom-linux
 
 # make sure we are in the right directory
 cd ${GITHUB_WORKSPACE}
@@ -40,7 +40,7 @@ cp -r ${OECORE_NATIVE_SYSROOT}/usr/share/libtool/* ${SDKTARGETSYSROOT}/usr/inclu
 cd ${GITHUB_WORKSPACE}
 # Run autoreconf to generate the configure script
 
-#source ./install/environment-setup-armv8-2a-poky-linux
+#source ./install/environment-setup-armv8-2a-qcom-linux
 cd ./modules/pa-pal-plugins/
 autoreconf -Wcross --verbose --install --force --exclude=autopoint
 autoconf --force
